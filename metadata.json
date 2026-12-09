@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Dr. Mario V. Stivala - La Cocha",
+  "description": "Portal oficial del Hospital Dr. Mario V. Stivala de La Cocha, Tucumán. Información de servicios, CAPS, atención a pacientes, bienestar y Pasantía Rural UNT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
